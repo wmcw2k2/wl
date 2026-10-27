@@ -52,7 +52,7 @@ DEFAULT_DOMAINS = [
 ]
 
 # ================= BOT CONFIGURATION =================
-BOT_TOKEN = '8854380624:AAGUIkAFRtiraWZFyFPt_uBQ3_BWSyK5iHU'
+BOT_TOKEN = '8870198839:AAEFywmflSdy47vssL7lGePkkwJYFgp3vD8'
 MY_OWNER_ID = 2076006645 # Only you can use the toggle command
 
 CHANNEL_1_LINK = "https://t.me/+q0A3T5Sm3l5kMWFh"
